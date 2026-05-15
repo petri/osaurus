@@ -8,6 +8,22 @@
             "state": "translated",
             "value": " Kopie"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopioi"
+          }
+        }
+      }
+    },
+    "%.0f GB free / %.0f GB": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.0f GB frei / %.0f GB"
+          }
         }
       }
     },
@@ -108,6 +124,12 @@
             "state": "translated",
             "value": "ALLE"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KAIKKI"
+          }
         }
       }
     },
@@ -117,6 +139,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ALLE MODELLE"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MUUT TEKOÄLYMALLIT"
           }
         }
       }
@@ -137,6 +165,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "API KEY"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API-AVAIN"
           }
         }
       }
@@ -188,6 +222,12 @@
             "state": "translated",
             "value": "Über Osaurus"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tietoja Osauruksesta"
+          }
         }
       }
     },
@@ -197,6 +237,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Über Systemberechtigungen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekoälyn oikeudet käyttää järjestelmääsi"
           }
         }
       }
@@ -217,6 +263,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bedienungshilfen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saavutettavuus"
           }
         }
       }
@@ -278,6 +330,12 @@
             "state": "translated",
             "value": "Hinzufügen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisää"
+          }
         }
       }
     },
@@ -288,6 +346,12 @@
             "state": "translated",
             "value": "Farbe hinzufügen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisää väri"
+          }
         }
       }
     },
@@ -297,6 +361,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Datei hinzufügen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisää tiedosto"
           }
         }
       }
@@ -318,6 +388,12 @@
             "state": "translated",
             "value": "Modell hinzufügen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisää tekoälymalli"
+          }
         }
       }
     },
@@ -338,6 +414,12 @@
             "state": "translated",
             "value": "Anbieter hinzufügen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisää palveluntarjoaja"
+          }
         }
       }
     },
@@ -347,6 +429,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tool hinzufügen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisää työkalu"
           }
         }
       }
@@ -388,6 +476,12 @@
             "state": "translated",
             "value": "Empfindlichkeit der Spracherkennung anpassen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Säädä äänentunnistuksen herkkyyttä"
+          }
         }
       }
     },
@@ -417,6 +511,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Agenten"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekoälyagentit"
           }
         }
       }
@@ -478,6 +578,12 @@
             "state": "translated",
             "value": "Alle"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaikki"
+          }
         }
       }
     },
@@ -487,6 +593,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alle Modelle"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaikki tekoälymallit"
           }
         }
       }
@@ -498,6 +610,12 @@
             "state": "translated",
             "value": "Alle Verarbeitung findet auf deinem Mac statt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaikki prosessointi tapahtuu omalla Mac-tietokoneellasi"
+          }
         }
       }
     },
@@ -507,6 +625,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Erlauben"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salli"
           }
         }
       }
@@ -728,6 +852,12 @@
             "state": "translated",
             "value": "Theme anwenden"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aseta teema"
+          }
         }
       }
     },
@@ -737,6 +867,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Genehmigung erforderlich"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edellyttää hyväksyntää"
           }
         }
       }
@@ -748,6 +884,12 @@
             "state": "translated",
             "value": "Genehmigen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hyväksy"
+          }
         }
       }
     },
@@ -758,6 +900,12 @@
             "state": "translated",
             "value": "Architektur"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arkkitehtuuri"
+          }
         }
       }
     },
@@ -767,6 +915,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Möchtest du diesen Chat wirklich löschen?"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oletko varma että haluat poistaa tämän keskustelun?"
           }
         }
       }
@@ -798,6 +952,12 @@
             "state": "translated",
             "value": "Fragen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kysy"
+          }
         }
       }
     },
@@ -808,6 +968,12 @@
             "state": "translated",
             "value": "KI fragen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kysy tekoälyltä"
+          }
         }
       }
     },
@@ -817,6 +983,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Assistent"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avustaja"
           }
         }
       }
@@ -838,6 +1010,12 @@
             "state": "translated",
             "value": "Datei anhängen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liitä tiedosto"
+          }
         }
       }
     },
@@ -847,6 +1025,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bild anhängen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liitä kuva"
           }
         }
       }
@@ -858,6 +1042,12 @@
             "state": "translated",
             "value": "Audio"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ääni"
+          }
         }
       }
     },
@@ -868,6 +1058,12 @@
             "state": "translated",
             "value": "Audiodatei"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Äänitiedosto"
+          }
         }
       }
     },
@@ -877,6 +1073,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Audioeingang"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Äänitulo"
           }
         }
       }
@@ -898,6 +1100,12 @@
             "state": "translated",
             "value": "Autor"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekijä"
+          }
         }
       }
     },
@@ -917,6 +1125,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Auto-Start"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovelluksen automaattikäynnistys"
           }
         }
       }
@@ -948,6 +1162,12 @@
             "state": "translated",
             "value": "Dateien automatisch nach Typ sortieren"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Järjestele tiedostoja automaattisesti halutulla tavalla"
+          }
         }
       }
     },
@@ -957,6 +1177,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Automatisiere wiederkehrende KI-Aufgaben mit individuellen Zeitplänen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aseta tekoäly toimimaan aikataulujen mukaan"
           }
         }
       }
@@ -978,6 +1204,12 @@
             "state": "translated",
             "value": "Automatisch"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automaattinen"
+          }
         }
       }
     },
@@ -987,6 +1219,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sendet Nachricht automatisch nach kurzer Pause"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lähettää viestin automaattisesti lyhyen tauon jälkeen"
           }
         }
       }
@@ -998,6 +1236,12 @@
             "state": "translated",
             "value": "Entlädt andere Modelle automatisch. Empfohlen für Standardnutzung."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automaattisesti poistaa muut tekoälymallit käytöstä (suositeltavaa normaalikäytössä)."
+          }
         }
       }
     },
@@ -1007,6 +1251,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Automatisierung"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automaatio"
           }
         }
       }
@@ -1018,6 +1268,12 @@
             "state": "translated",
             "value": "Automatisierung (Kalender)"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Kalenteri -automaatio"
+          }
         }
       }
     },
@@ -1027,6 +1283,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Automatisierung (Mail)"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Mail - automaatio"
           }
         }
       }
@@ -1038,6 +1300,12 @@
             "state": "translated",
             "value": "Autonome Agenten"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autonomiset agentit"
+          }
         }
       }
     },
@@ -1047,6 +1315,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Autonome Ausführung"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automaattisuoritus"
           }
         }
       }
@@ -1058,6 +1332,12 @@
             "state": "translated",
             "value": "Autonome Ausführung"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automaattinen suoritus"
+          }
         }
       }
     },
@@ -1068,6 +1348,12 @@
             "state": "translated",
             "value": "Verfügbare Modelle"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytettävissä olevat tekoälymallit"
+          }
         }
       }
     },
@@ -1077,6 +1363,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Verfügbare Tools"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekoälyn käytettävissä olevat työkalut"
           }
         }
       }
@@ -1098,6 +1390,12 @@
             "state": "translated",
             "value": "Ø Latenz"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keskimääräinen viive"
+          }
         }
       }
     },
@@ -1107,6 +1405,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zurück"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Takaisin"
           }
         }
       }
@@ -1118,6 +1422,12 @@
             "state": "translated",
             "value": "Hintergrund"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tausta"
+          }
         }
       }
     },
@@ -1127,6 +1437,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hintergrundbild"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taustakuva"
           }
         }
       }
@@ -1148,6 +1464,12 @@
             "state": "translated",
             "value": "Ausgewogen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasapainotettu"
+          }
         }
       }
     },
@@ -1157,6 +1479,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ausgewogen für normale Konversation"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasapainotettu normaalille keskustelulle"
           }
         }
       }
@@ -1198,6 +1526,12 @@
             "state": "translated",
             "value": "Rahmen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reunat"
+          }
         }
       }
     },
@@ -1207,6 +1541,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kurzbeschreibung (optional)"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lyhyt kuvaus (valinnainen)"
           }
         }
       }
@@ -1218,6 +1558,12 @@
             "state": "translated",
             "value": "Durchsuchen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarjolla"
+          }
         }
       }
     },
@@ -1227,6 +1573,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Plugins durchsuchen und verwalten"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selaa tarjolla olevia lisäosia ja hallinnoi niiden käyttöä"
           }
         }
       }
@@ -1308,6 +1660,12 @@
             "state": "translated",
             "value": "Integriert"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esimerkki"
+          }
         }
       }
     },
@@ -1317,6 +1675,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Integrierte Themes"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vakioteemat"
           }
         }
       }
@@ -1328,6 +1692,12 @@
             "state": "translated",
             "value": "Eingebaute Skills sind schreibgeschützt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vakiotaitoja ei voi muokata"
+          }
         }
       }
     },
@@ -1338,6 +1708,12 @@
             "state": "translated",
             "value": "Integrierte Themes können nicht direkt bearbeitet werden"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vakioteemoja ei voi muokata"
+          }
         }
       }
     },
@@ -1347,6 +1723,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "VERBINDUNG"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YHTEYSASETUKSET"
           }
         }
       }
@@ -1398,6 +1780,12 @@
             "state": "translated",
             "value": "Kalender"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kalenteri"
+          }
         }
       }
     },
@@ -1407,6 +1795,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abbrechen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peru"
           }
         }
       }
@@ -1418,6 +1812,12 @@
             "state": "translated",
             "value": "Download abbrechen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peru lataus"
+          }
         }
       }
     },
@@ -1427,6 +1827,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bearbeitung abbrechen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peru muokkaus"
           }
         }
       }
@@ -1438,6 +1844,12 @@
             "state": "translated",
             "value": "Spracheingabe abbrechen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peru äänisyöte"
+          }
         }
       }
     },
@@ -1447,6 +1859,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abgebrochen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peruttu"
           }
         }
       }
@@ -1468,6 +1886,12 @@
             "state": "translated",
             "value": "Fähigkeit"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kyvykkyys"
+          }
         }
       }
     },
@@ -1478,6 +1902,12 @@
             "state": "translated",
             "value": "Kategorie"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kategoria"
+          }
         }
       }
     },
@@ -1487,6 +1917,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ordner ändern"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaihda kansiota"
           }
         }
       }
@@ -1528,12 +1964,24 @@
             "state": "translated",
             "value": "Ändern…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaihda…"
+          }
         }
       }
     },
     "Chat": {
       "localizations": {
         "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat"
+          }
+        },
+        "fi": {
           "stringUnit": {
             "state": "translated",
             "value": "Chat"
@@ -1548,6 +1996,12 @@
             "state": "translated",
             "value": "Chat-Oberfläche"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat-käyttöliittymä"
+          }
         }
       }
     },
@@ -1557,6 +2011,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nach Updates suchen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarkista päivitykset"
           }
         }
       }
@@ -1568,6 +2028,12 @@
             "state": "translated",
             "value": "Datei auswählen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse tiedosto"
+          }
         }
       }
     },
@@ -1577,6 +2043,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ordner wählen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse kansio"
           }
         }
       }
@@ -1588,6 +2060,12 @@
             "state": "translated",
             "value": "Bild wählen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse kuva"
+          }
         }
       }
     },
@@ -1598,6 +2076,12 @@
             "state": "translated",
             "value": "Lokales Modell wählen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse paikallinen tekoälymalli"
+          }
         }
       }
     },
@@ -1607,6 +2091,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Anbieter auswählen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse tekoälypalveluntarjoaja"
           }
         }
       }
@@ -1638,6 +2128,12 @@
             "state": "translated",
             "value": "Löschen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tyhjennä"
+          }
         }
       }
     },
@@ -1647,6 +2143,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alles löschen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tyhjennä kaikki"
           }
         }
       }
@@ -1667,6 +2169,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alles löschen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tyhjennä kaikki"
           }
         }
       }
@@ -1738,6 +2246,12 @@
             "state": "translated",
             "value": "Schließen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sulje"
+          }
         }
       }
     },
@@ -1758,6 +2272,12 @@
             "state": "translated",
             "value": "Fenster schließen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sulje ikkuna"
+          }
         }
       }
     },
@@ -1777,6 +2297,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Befehlszeilen-Tool"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komentorivityökalu"
           }
         }
       }
@@ -1828,6 +2354,12 @@
             "state": "translated",
             "value": "Abgeschlossen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valmis"
+          }
         }
       }
     },
@@ -1838,6 +2370,12 @@
             "state": "translated",
             "value": "Komponenten"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komponentit"
+          }
         }
       }
     },
@@ -1847,6 +2385,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Computer-Audio"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tietokoneen ääni"
           }
         }
       }
@@ -1988,6 +2532,12 @@
             "state": "translated",
             "value": "Verbinden"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yhdistä"
+          }
         }
       }
     },
@@ -1997,6 +2547,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Anbieter verbinden"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yhdistä tekoälypalveluntarjoajaan"
           }
         }
       }
@@ -2038,6 +2594,12 @@
             "state": "translated",
             "value": "Mit einem Remote-API-Anbieter verbinden"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ota tekoälypalveluja käyttöön palveluntarjoajien rajapintojen kautta"
+          }
         }
       }
     },
@@ -2058,6 +2620,12 @@
             "state": "translated",
             "value": "Verbunden"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytössä"
+          }
         }
       }
     },
@@ -2067,6 +2635,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Verbinde..."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yhdistetään…"
           }
         }
       }
@@ -2087,6 +2661,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kontakte"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yhteystiedot"
           }
         }
       }
@@ -2128,6 +2708,12 @@
             "state": "translated",
             "value": "Weiter"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jatka"
+          }
         }
       }
     },
@@ -2137,6 +2723,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dauerhaftes Zuhören"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jatkuva kuuntelu"
           }
         }
       }
@@ -2168,6 +2760,12 @@
             "state": "translated",
             "value": "Konversation"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keskustelu"
+          }
         }
       }
     },
@@ -2198,6 +2796,12 @@
             "state": "translated",
             "value": "Kopieren"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopioi"
+          }
         }
       }
     },
@@ -2218,6 +2822,12 @@
             "state": "translated",
             "value": "Bild kopieren"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopioi kuva"
+          }
         }
       }
     },
@@ -2227,6 +2837,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "URL kopieren"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopioi URL"
           }
         }
       }
@@ -2338,6 +2954,12 @@
             "state": "translated",
             "value": "Agent erstellen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luo agentti"
+          }
         }
       }
     },
@@ -2357,6 +2979,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zeitplan erstellen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisää aikataulutettu tehtävä"
           }
         }
       }
@@ -2378,6 +3006,12 @@
             "state": "translated",
             "value": "Theme erstellen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luo uusi teema"
+          }
         }
       }
     },
@@ -2387,6 +3021,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Watcher erstellen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisää vahti"
           }
         }
       }
@@ -2407,6 +3047,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Erstelle dein erstes eigenes Theme"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luo ensimmäinen oma ulkoasuteemasi"
           }
         }
       }
@@ -2437,6 +3083,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Erstelle deinen ersten Watcher"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luo ensimmäinen vahtisi"
           }
         }
       }
@@ -2488,6 +3140,12 @@
             "state": "translated",
             "value": "Erstelle individuelle Assistenten mit einzigartigen Verhaltensweisen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tee eri käyttötarkoituksia varten sopivia tekoälyjä"
+          }
         }
       }
     },
@@ -2527,6 +3185,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aktuell aktiv"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytössä"
           }
         }
       }
@@ -2598,6 +3262,12 @@
             "state": "translated",
             "value": "Anpassen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Räätälöi"
+          }
         }
       }
     },
@@ -2618,6 +3288,12 @@
             "state": "translated",
             "value": "Passe das Aussehen deiner Chat-Oberfläche an"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mukauta chat-käyttöliittymän ulkoasua"
+          }
         }
       }
     },
@@ -2627,6 +3303,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "GEFAHRENBEREICH"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TIETOJA HÄVITTÄVÄT TOIMENPITEET"
           }
         }
       }
@@ -2647,6 +3329,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Täglich"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päivittäin"
           }
         }
       }
@@ -2678,6 +3366,12 @@
             "state": "translated",
             "value": "Datenbank"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tietokanta"
+          }
         }
       }
     },
@@ -2697,6 +3391,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tag"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päivä"
           }
         }
       }
@@ -2728,6 +3428,12 @@
             "state": "translated",
             "value": "Entscheidung"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päätös"
+          }
         }
       }
     },
@@ -2737,6 +3443,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Standard"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oletus"
           }
         }
       }
@@ -2758,6 +3470,12 @@
             "state": "translated",
             "value": "Standard-Agent"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oletusagentti"
+          }
         }
       }
     },
@@ -2767,6 +3485,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Standard-Modell"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oletusmalli"
           }
         }
       }
@@ -2797,6 +3521,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Löschen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poista"
           }
         }
       }
@@ -2848,6 +3578,12 @@
             "state": "translated",
             "value": "Ablehnen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiellä"
+          }
         }
       }
     },
@@ -2867,6 +3603,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Beschreibung"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuvaus"
           }
         }
       }
@@ -2928,6 +3670,12 @@
             "state": "translated",
             "value": "Deaktiviert"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pois päältä"
+          }
         }
       }
     },
@@ -2961,12 +3709,28 @@
         }
       }
     },
+    "Disk": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Festplatte"
+          }
+        }
+      }
+    },
     "Dismiss": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Schließen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ohita"
           }
         }
       }
@@ -2978,6 +3742,12 @@
             "state": "translated",
             "value": "Dokument"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dokumentti"
+          }
         }
       }
     },
@@ -2987,6 +3757,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dokumentation"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dokumentaatio"
           }
         }
       }
@@ -3028,6 +3804,12 @@
             "state": "translated",
             "value": "Herunterladen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lataa"
+          }
         }
       }
     },
@@ -3047,6 +3829,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lokales Modell herunterladen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lataa paikallisesti suoritettava tekoälymalli"
           }
         }
       }
@@ -3068,6 +3856,12 @@
             "state": "translated",
             "value": "Heruntergeladen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladatut"
+          }
         }
       }
     },
@@ -3088,6 +3882,12 @@
             "state": "translated",
             "value": "Wird heruntergeladen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladataan"
+          }
         }
       }
     },
@@ -3098,6 +3898,12 @@
             "state": "translated",
             "value": "Downloads"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladattu"
+          }
         }
       }
     },
@@ -3107,6 +3913,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Downloads-Organizer"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiedostojen järjestelijä"
           }
         }
       }
@@ -3127,6 +3939,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dropbox-Automatisierung"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jaettujen tiedostojen muutostenhallinta"
           }
         }
       }
@@ -3167,6 +3985,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bearbeiten"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muokkaa"
           }
         }
       }
@@ -3228,6 +4052,12 @@
             "state": "translated",
             "value": "Aktivieren"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ota käyttöön"
+          }
         }
       }
     },
@@ -3277,6 +4107,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aktiviert"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytössä"
           }
         }
       }
@@ -3348,6 +4184,12 @@
             "state": "translated",
             "value": "Fehler"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Virhe"
+          }
         }
       }
     },
@@ -3367,6 +4209,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fehler"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Virheet"
           }
         }
       }
@@ -3388,6 +4236,12 @@
             "state": "translated",
             "value": "Jedes Plugin aufklappen, um die erforderlichen Berechtigungen zu erteilen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarvittavat oikeudet voi antaa lisäosan asetuksista lisäosaa klikkaamalla."
+          }
         }
       }
     },
@@ -3408,6 +4262,12 @@
             "state": "translated",
             "value": "Erkläre "
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selitä"
+          }
         }
       }
     },
@@ -3427,6 +4287,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Exportieren"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vie"
           }
         }
       }
@@ -3467,6 +4333,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fakt"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fakta"
           }
         }
       }
@@ -3568,6 +4440,12 @@
             "state": "translated",
             "value": "Schnell"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nopea"
+          }
         }
       }
     },
@@ -3617,6 +4495,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Füllen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Täytä"
           }
         }
       }
@@ -3728,6 +4612,12 @@
             "state": "translated",
             "value": "Aus Datei"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiedostosta"
+          }
         }
       }
     },
@@ -3737,6 +4627,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Von GitHub"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub-palvelusta"
+          }
+        }
+      }
+    },
+    "From MLX registry": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus MLX-Registry"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple MLX-teknologiaa käyttävien mallien kokoelma"
           }
         }
       }
@@ -3807,6 +4719,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zugangsschlüssel generieren"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muodosta pääsyavain"
           }
         }
       }
@@ -3968,6 +4886,12 @@
             "state": "translated",
             "value": "Guten Tag"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hyvää iltapäivää"
+          }
         }
       }
     },
@@ -3978,6 +4902,12 @@
             "state": "translated",
             "value": "Guten Abend"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hyvää iltaa"
+          }
         }
       }
     },
@@ -3987,6 +4917,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Guten Morgen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hyvää huomenta"
           }
         }
       }
@@ -4018,6 +4954,12 @@
             "state": "translated",
             "value": "Erteilen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salli"
+          }
         }
       }
     },
@@ -4038,6 +4980,12 @@
             "state": "translated",
             "value": "Erteilt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sallittu"
+          }
         }
       }
     },
@@ -4048,6 +4996,12 @@
             "state": "translated",
             "value": "HTTP-API"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTTP-ohjelmointirajapinta"
+          }
         }
       }
     },
@@ -4057,6 +5011,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hallo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hei"
           }
         }
       }
@@ -4118,6 +5078,12 @@
             "state": "translated",
             "value": "Verlauf"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historia"
+          }
         }
       }
     },
@@ -4128,6 +5094,12 @@
             "state": "translated",
             "value": "Stündlich"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tunneittain"
+          }
         }
       }
     },
@@ -4137,6 +5109,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Wie kann ich dir heute helfen?"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miten voin tänään auttaa?"
           }
         }
       }
@@ -4178,6 +5156,12 @@
             "state": "translated",
             "value": "ANWEISUNGEN"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OHJEET"
+          }
         }
       }
     },
@@ -4187,6 +5171,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Identität"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tunnistetiedot"
           }
         }
       }
@@ -4228,6 +5218,12 @@
             "state": "translated",
             "value": "Bild"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuva"
+          }
         }
       }
     },
@@ -4237,6 +5233,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Importieren"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuo"
           }
         }
       }
@@ -4248,6 +5250,12 @@
             "state": "translated",
             "value": "Importfehler"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuontivirhe"
+          }
         }
       }
     },
@@ -4257,6 +5265,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Import fehlgeschlagen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuonti epäonnistui"
           }
         }
       }
@@ -4308,6 +5322,12 @@
             "state": "translated",
             "value": "Importiere…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuodaan…"
+          }
         }
       }
     },
@@ -4357,6 +5377,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Einblicke"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Järjestelmän seuranta"
           }
         }
       }
@@ -4421,12 +5447,34 @@
         }
       }
     },
+    "Installed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installiert"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asennettu"
+          }
+        }
+      }
+    },
     "Instructions": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Anweisungen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ohjeet"
           }
         }
       }
@@ -4458,6 +5506,12 @@
             "state": "translated",
             "value": "Intervall"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Väli"
+          }
         }
       }
     },
@@ -4468,6 +5522,12 @@
             "state": "translated",
             "value": "Ungültiges JSON"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Epäkelpo JSON"
+          }
         }
       }
     },
@@ -4477,6 +5537,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Isolierte Ausführung"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "eristetty suoritus"
           }
         }
       }
@@ -4497,6 +5563,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "JSON-Vorschau"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JSON-esikatselu"
           }
         }
       }
@@ -4528,6 +5600,12 @@
             "state": "translated",
             "value": "Schlüssel"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avain"
+          }
         }
       }
     },
@@ -4537,6 +5615,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tastenkürzel"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näppäinoikotiet"
           }
         }
       }
@@ -4578,6 +5662,12 @@
             "state": "translated",
             "value": "Groß"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suuri"
+          }
         }
       }
     },
@@ -4587,6 +5677,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Groß (4 GB+)"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suuri (4 GB+)"
           }
         }
       }
@@ -4598,6 +5694,12 @@
             "state": "translated",
             "value": "Osaurus beim Anmelden starten"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käynnistä Osaurus tietokoneelle sisäänkirjautuessa"
+          }
         }
       }
     },
@@ -4607,6 +5709,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mehr erfahren"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lue lisää"
           }
         }
       }
@@ -4627,6 +5735,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Leer lassen, um den aktuellen Wert beizubehalten"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jätä tyhjäksi jatkaaksesi tallennetun avaimen käyttöä"
           }
         }
       }
@@ -4667,6 +5781,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lizenz"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisenssi"
           }
         }
       }
@@ -4718,6 +5838,12 @@
             "state": "translated",
             "value": "Hört zu…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuunnellaan..."
+          }
         }
       }
     },
@@ -4748,6 +5874,12 @@
             "state": "translated",
             "value": "Geladene Modelle"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladatut tekoälymallit"
+          }
         }
       }
     },
@@ -4777,6 +5909,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bild wird geladen…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladataan kuvaa..."
           }
         }
       }
@@ -4828,6 +5966,12 @@
             "state": "translated",
             "value": "Laden…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladataan…"
+          }
         }
       }
     },
@@ -4868,6 +6012,12 @@
             "state": "translated",
             "value": "Standort"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sijainti"
+          }
         }
       }
     },
@@ -4877,6 +6027,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Protokolle"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokitiedot"
           }
         }
       }
@@ -4917,6 +6073,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Wartung"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ylläpito"
           }
         }
       }
@@ -4998,6 +6160,12 @@
             "state": "translated",
             "value": "Systemberechtigungen für Plugins und Funktionen verwalten"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hallinnoi lisäosien ja toimintojen tarvitsemia oikeuksia"
+          }
         }
       }
     },
@@ -5078,6 +6246,12 @@
             "state": "translated",
             "value": "Karten"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kartat"
+          }
         }
       }
     },
@@ -5097,6 +6271,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Max. Token"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokenien enimmäismäärä"
           }
         }
       }
@@ -5138,6 +6318,12 @@
             "state": "translated",
             "value": "Gedächtnis"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muisti"
+          }
         }
       }
     },
@@ -5178,6 +6364,12 @@
             "state": "translated",
             "value": "Nachricht oder Dateien anhängen…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kirjoita ja/tai liitä tiedostoja…"
+          }
         }
       }
     },
@@ -5187,6 +6379,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nachricht oder Bild einfügen…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kirjoita ja/tai liitä kuvia…"
           }
         }
       }
@@ -5208,6 +6406,12 @@
             "state": "translated",
             "value": "Mikrofon"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mikrofoni"
+          }
         }
       }
     },
@@ -5228,6 +6432,12 @@
             "state": "translated",
             "value": "Minute der Stunde"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tunnin minuutti"
+          }
         }
       }
     },
@@ -5237,6 +6447,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Minuten"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minuutit"
           }
         }
       }
@@ -5257,6 +6473,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modell"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Malli"
           }
         }
       }
@@ -5348,6 +6570,12 @@
             "state": "translated",
             "value": "Modelle"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekoälymallit"
+          }
         }
       }
     },
@@ -5388,6 +6616,12 @@
             "state": "translated",
             "value": "API-Anfragen und Performance überwachen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seuraa Osaurus-palvelimen käyttöä"
+          }
         }
       }
     },
@@ -5397,6 +6631,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ordner auf Änderungen überwachen und Arbeitsaufgaben automatisch auslösen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Osaurus vahtii kansioiden sisältöjä ja käynnistää agentteja kun tiedostoja lisätään, poistetaan tai muutetaan."
           }
         }
       }
@@ -5408,6 +6648,12 @@
             "state": "translated",
             "value": "Ordner auf Änderungen überwachen und Arbeitsaufgaben automatisch auslösen."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisoi tiedostojen käsittelyä tekoälyagenteilla."
+          }
         }
       }
     },
@@ -5418,6 +6664,12 @@
             "state": "translated",
             "value": "Monat"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuukausi"
+          }
         }
       }
     },
@@ -5427,6 +6679,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Monatlich"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuukausittain"
           }
         }
       }
@@ -5458,6 +6716,12 @@
             "state": "translated",
             "value": "Name"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nimi"
+          }
         }
       }
     },
@@ -5477,6 +6741,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Navigation"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigointi"
           }
         }
       }
@@ -5528,6 +6798,12 @@
             "state": "translated",
             "value": "Neuer Chat"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uusi Chat"
+          }
         }
       }
     },
@@ -5537,6 +6813,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Neuer Zeitplan…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uusi aikataulu..."
           }
         }
       }
@@ -5558,6 +6840,12 @@
             "state": "translated",
             "value": "Neues Tool"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uusi tekoälytyökalu"
+          }
         }
       }
     },
@@ -5568,6 +6856,12 @@
             "state": "translated",
             "value": "Neuer Watcher…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uusi vahti"
+          }
         }
       }
     },
@@ -5577,6 +6871,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Neues Fenster"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uusi ikkuna"
           }
         }
       }
@@ -5598,6 +6898,12 @@
             "state": "translated",
             "value": "Weiter"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seuraava"
+          }
         }
       }
     },
@@ -5607,6 +6913,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Keine Agenten"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei agentteja"
           }
         }
       }
@@ -5658,6 +6970,12 @@
             "state": "translated",
             "value": "Keine Watcher"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei seuraimia"
+          }
         }
       }
     },
@@ -5667,6 +6985,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Keine aktiven Aufgaben"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei aktiivisia tehtäviä"
           }
         }
       }
@@ -5708,6 +7032,12 @@
             "state": "translated",
             "value": "Noch keine Chat-Sitzungen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei yhtään chat-keskustelua vielä"
+          }
         }
       }
     },
@@ -5718,6 +7048,12 @@
             "state": "translated",
             "value": "Noch keine Gesprächszusammenfassungen."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei keskusteluyhteenvetoja vielä"
+          }
         }
       }
     },
@@ -5727,6 +7063,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Noch keine Gespräche"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei keskusteluja vielä"
           }
         }
       }
@@ -5747,6 +7089,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Keine Beschreibung"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei kuvausta"
           }
         }
       }
@@ -5788,6 +7136,12 @@
             "state": "translated",
             "value": "Keine Datei ausgewählt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei valittua tiedostoa"
+          }
         }
       }
     },
@@ -5797,6 +7151,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kein Ordner ausgewählt"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei valittua kansiota"
           }
         }
       }
@@ -6008,6 +7368,12 @@
             "state": "translated",
             "value": "Keine Zeitpläne mit diesem Agenten verknüpft"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agentille ei ole annettu aikataulutettuja tehtäviä"
+          }
         }
       }
     },
@@ -6058,6 +7424,12 @@
             "state": "translated",
             "value": "Keine Watcher mit diesem Agenten verknüpft"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agentti ei reagoi minkään kansion sisällön muutoksiin"
+          }
         }
       }
     },
@@ -6088,6 +7460,12 @@
             "state": "translated",
             "value": "Keine"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei mitään"
+          }
         }
       }
     },
@@ -6097,6 +7475,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nicht verbunden"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei yhteydessä"
           }
         }
       }
@@ -6118,6 +7502,12 @@
             "state": "translated",
             "value": "Nicht erteilt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei sallittu"
+          }
         }
       }
     },
@@ -6138,6 +7528,12 @@
             "state": "translated",
             "value": "Nicht verfügbar"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei saatavilla"
+          }
         }
       }
     },
@@ -6148,6 +7544,12 @@
             "state": "translated",
             "value": "Nicht gesetzt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei asetettu"
+          }
         }
       }
     },
@@ -6157,6 +7559,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Notizen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muistiinpanot"
           }
         }
       }
@@ -6188,6 +7596,12 @@
             "state": "translated",
             "value": "Aus"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pois"
+          }
         }
       }
     },
@@ -6197,6 +7611,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ein"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päällä"
           }
         }
       }
@@ -6208,6 +7628,12 @@
             "state": "translated",
             "value": "In diesem Netzwerk"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tässä tietoliikenneverkossa"
+          }
         }
       }
     },
@@ -6217,6 +7643,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Einmalig"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kerran"
           }
         }
       }
@@ -6238,6 +7670,12 @@
             "state": "translated",
             "value": "Noch ein Schritt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enää yksi askel"
+          }
         }
       }
     },
@@ -6248,6 +7686,12 @@
             "state": "translated",
             "value": "Öffnen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa"
+          }
         }
       }
     },
@@ -6257,6 +7701,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "KI-Chat öffnen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keskustele tekoälyn kanssa"
           }
         }
       }
@@ -6278,6 +7728,12 @@
             "state": "translated",
             "value": "Datei öffnen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa tiedosto"
+          }
         }
       }
     },
@@ -6287,6 +7743,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vollbild öffnen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa koko ruudulla"
           }
         }
       }
@@ -6328,6 +7790,12 @@
             "state": "translated",
             "value": "Einstellungen öffnen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa asetukset"
+          }
         }
       }
     },
@@ -6358,6 +7826,12 @@
             "state": "translated",
             "value": "Datei öffnen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa tiedosto"
+          }
         }
       }
     },
@@ -6367,6 +7841,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "In neuem Fenster öffnen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa uudessa ikkunassa"
           }
         }
       }
@@ -6398,6 +7878,12 @@
             "state": "translated",
             "value": "Mit Standardanwendung öffnen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa oletussovelluksessa"
+          }
         }
       }
     },
@@ -6418,6 +7904,12 @@
             "state": "translated",
             "value": "OpenAI-kompatibel"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yhteensopiva OpenAI-palvelun kanssa"
+          }
         }
       }
     },
@@ -6428,6 +7920,12 @@
             "state": "translated",
             "value": "OpenRouter, MiniMax, etc."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenRouter, MiniMax, jne."
+          }
         }
       }
     },
@@ -6437,6 +7935,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Optional"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valinnainen"
           }
         }
       }
@@ -6478,6 +7982,12 @@
             "state": "translated",
             "value": "Dateien organisieren"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Järjestele tiedostoni"
+          }
         }
       }
     },
@@ -6487,6 +7997,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Osaurus-Agent"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Osaurus-agentti"
           }
         }
       }
@@ -6507,6 +8023,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Osaurus Server"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Osaurus-palvelin"
           }
         }
       }
@@ -6568,6 +8090,12 @@
             "state": "translated",
             "value": "Übersicht"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yleiskuva"
+          }
         }
       }
     },
@@ -6577,6 +8105,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deine eigene KI."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekoäly omilla ehdoillasi."
           }
         }
       }
@@ -6608,6 +8142,12 @@
             "state": "translated",
             "value": "Parakeet v2 (Englisch)"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parakeet v2 (Englanninkielinen)"
+          }
         }
       }
     },
@@ -6617,6 +8157,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Parakeet v3 (Mehrsprachig)"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parakeet v3 (monikielinen)"
           }
         }
       }
@@ -6678,6 +8224,12 @@
             "state": "translated",
             "value": "Geduldig"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potilas"
+          }
         }
       }
     },
@@ -6687,6 +8239,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pausieren"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tauko"
           }
         }
       }
@@ -6698,6 +8256,12 @@
             "state": "translated",
             "value": "Pausenerkennung"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tauon tunnistus"
+          }
         }
       }
     },
@@ -6708,6 +8272,12 @@
             "state": "translated",
             "value": "Pausiere zum Senden"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pidä tauko lähettääksesi"
+          }
         }
       }
     },
@@ -6717,6 +8287,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ausstehend"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odottaa"
           }
         }
       }
@@ -6738,6 +8314,12 @@
             "state": "translated",
             "value": "Berechtigung erforderlich"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaatii luvan antamista"
+          }
         }
       }
     },
@@ -6747,6 +8329,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Berechtigungen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käyttöoikeudet"
           }
         }
       }
@@ -6848,6 +8436,12 @@
             "state": "translated",
             "value": "Plugins"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisäosat"
+          }
         }
       }
     },
@@ -6938,6 +8532,12 @@
             "state": "translated",
             "value": "Drucken"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tulosta"
+          }
         }
       }
     },
@@ -6958,6 +8558,12 @@
             "state": "translated",
             "value": "Standardmäßig privat"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oletuksena yksityinen"
+          }
         }
       }
     },
@@ -6968,6 +8574,12 @@
             "state": "translated",
             "value": "Geteilte Dateien bei Änderung verarbeiten"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käsittele esim. DropBox - tiedostojen muutokset automaattisesti"
+          }
         }
       }
     },
@@ -6977,6 +8589,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Verarbeitet"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käsittelee"
           }
         }
       }
@@ -6998,6 +8616,12 @@
             "state": "translated",
             "value": "Profil gespeichert"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profiili tallennettu"
+          }
         }
       }
     },
@@ -7007,6 +8631,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fortschritt"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edistyminen"
           }
         }
       }
@@ -7025,8 +8655,14 @@
       "localizations": {
         "de": {
           "stringUnit": {
-            "state": "translated",
+            "state": "needs_review",
             "value": "Anbieter"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekoälypalveluntarjoajat"
           }
         }
       }
@@ -7068,6 +8704,12 @@
             "state": "translated",
             "value": "Schnellaktionen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pikatoiminnot"
+          }
         }
       }
     },
@@ -7077,6 +8719,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kurzführung"
+          }
+        }
+      }
+    },
+    "RAM": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arbeitsspeicher"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RAM-muisti"
           }
         }
       }
@@ -7107,6 +8765,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "EMPFOHLEN"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SUOSITELLUT"
           }
         }
       }
@@ -7148,6 +8812,12 @@
             "state": "translated",
             "value": "RESSOURCEN"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LAITERESURSSIT"
+          }
         }
       }
     },
@@ -7157,6 +8827,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ERGEBNIS"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LOPPUTULOS"
           }
         }
       }
@@ -7178,6 +8854,12 @@
             "state": "translated",
             "value": "Bereit"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valmis"
+          }
         }
       }
     },
@@ -7198,6 +8880,12 @@
             "state": "translated",
             "value": "Bereit zum Starten"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valmis aloittamaan"
+          }
         }
       }
     },
@@ -7207,6 +8895,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Größe neu berechnen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uudelleenlaske koko"
           }
         }
       }
@@ -7228,6 +8922,12 @@
             "state": "translated",
             "value": "Empfohlen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suositeltu"
+          }
         }
       }
     },
@@ -7238,6 +8938,12 @@
             "state": "translated",
             "value": "Aufnahme…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tallentaa…"
+          }
         }
       }
     },
@@ -7247,6 +8953,32 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aufnahme… Neuen Kurzbefehl drücken"
+          }
+        }
+      }
+    },
+    "Recovery": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiederherstellung"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palautus"
+          }
+        }
+      }
+    },
+    "Recovery code saved": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiederherstellungscode gespeichert"
           }
         }
       }
@@ -7267,6 +8999,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aktualisieren"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päivitä"
           }
         }
       }
@@ -7338,6 +9076,12 @@
             "state": "translated",
             "value": "Zeitpläne aktualisieren"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päivitä aikataulut"
+          }
         }
       }
     },
@@ -7347,6 +9091,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aktualisiere..."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päivittää…"
           }
         }
       }
@@ -7398,6 +9148,12 @@
             "state": "translated",
             "value": "Erinnerungen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muistutukset"
+          }
         }
       }
     },
@@ -7407,6 +9163,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Entfernen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poista"
           }
         }
       }
@@ -7428,6 +9190,12 @@
             "state": "translated",
             "value": "Bild entfernen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poista kuva"
+          }
         }
       }
     },
@@ -7448,6 +9216,12 @@
             "state": "translated",
             "value": "Datei entfernen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poista tiedosto"
+          }
         }
       }
     },
@@ -7458,6 +9232,12 @@
             "state": "translated",
             "value": "Umbenennen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uudelleennimeä"
+          }
         }
       }
     },
@@ -7467,6 +9247,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Screenshots umbenennen und organisieren"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nimeä ja lajittele kuvakaappauksia"
           }
         }
       }
@@ -7488,6 +9274,12 @@
             "state": "translated",
             "value": "Problem melden…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anna palautetta ongelmasta..."
+          }
         }
       }
     },
@@ -7497,6 +9289,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Anfrage"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pyyntö"
           }
         }
       }
@@ -7568,6 +9366,12 @@
             "state": "translated",
             "value": "Zurücksetzen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palauta"
+          }
         }
       }
     },
@@ -7608,6 +9412,12 @@
             "state": "translated",
             "value": "Auf Standard zurücksetzen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palauta alkuasetukset"
+          }
         }
       }
     },
@@ -7618,6 +9428,12 @@
             "state": "translated",
             "value": "Auf Standards zurücksetzen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palauta alkuasetukset"
+          }
         }
       }
     },
@@ -7627,6 +9443,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Auf Standard zurücksetzen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palauta alkuasetukset"
           }
         }
       }
@@ -7688,6 +9510,12 @@
             "state": "translated",
             "value": "Startet neu"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uudelleenkäynnistetään"
+          }
         }
       }
     },
@@ -7718,6 +9546,12 @@
             "state": "translated",
             "value": "Ansicht zurücksetzen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palauta perusasetukset"
+          }
         }
       }
     },
@@ -7738,6 +9572,12 @@
             "state": "translated",
             "value": "Ergebnis"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lopputulos"
+          }
         }
       }
     },
@@ -7748,6 +9588,12 @@
             "state": "translated",
             "value": "Fortsetzen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jatka"
+          }
         }
       }
     },
@@ -7757,6 +9603,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Erneut versuchen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yritä uudelleen"
           }
         }
       }
@@ -7777,6 +9629,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Im Finder anzeigen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä Finder - tiedostojenhallinnassa"
           }
         }
       }
@@ -7808,6 +9666,12 @@
             "state": "translated",
             "value": "Routen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reitit"
+          }
         }
       }
     },
@@ -7817,6 +9681,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "LLMs lokal ausführen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytä tekoälymalleja paikallisesti"
           }
         }
       }
@@ -7878,6 +9748,12 @@
             "state": "translated",
             "value": "Läuft"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käynnissä"
+          }
         }
       }
     },
@@ -7887,6 +9763,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Läuft auf Port %@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suoritetaan portissa %@"
           }
         }
       }
@@ -7938,6 +9820,12 @@
             "state": "translated",
             "value": "STATUS"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JÄRJESTELMÅN TILA"
+          }
         }
       }
     },
@@ -7948,6 +9836,12 @@
             "state": "translated",
             "value": "Sichere, isolierte Ausführung"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turvallinen, eristetty suoritus"
+          }
         }
       }
     },
@@ -7957,6 +9851,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sandbox"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoympäristö"
           }
         }
       }
@@ -8058,6 +9958,12 @@
             "state": "translated",
             "value": "Speichern"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tallenna"
+          }
         }
       }
     },
@@ -8067,6 +9973,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Änderungen speichern"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tallenna muutokset"
           }
         }
       }
@@ -8078,6 +9990,12 @@
             "state": "translated",
             "value": "Bild speichern"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tallenna kuva"
+          }
         }
       }
     },
@@ -8087,6 +10005,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bild speichern…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tallenna kuva..."
           }
         }
       }
@@ -8118,6 +10042,12 @@
             "state": "translated",
             "value": "Gespeichert"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tallennettu"
+          }
         }
       }
     },
@@ -8127,6 +10057,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gespeichert!"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tallennettu!"
           }
         }
       }
@@ -8138,6 +10074,12 @@
             "state": "translated",
             "value": "Geplant für"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aikataulutettu"
+          }
         }
       }
     },
@@ -8147,6 +10089,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zeitpläne"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aikataulutetut tehtävät"
           }
         }
       }
@@ -8158,6 +10106,12 @@
             "state": "translated",
             "value": "Bildschirmaufnahme"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruuduntallennus"
+          }
         }
       }
     },
@@ -8167,6 +10121,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Screenshot-Manager"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuvakaappausten hallinta"
           }
         }
       }
@@ -8178,6 +10138,12 @@
             "state": "translated",
             "value": "Suchen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haku"
+          }
         }
       }
     },
@@ -8187,6 +10153,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Einstellungen durchsuchen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etsi asetuksista"
           }
         }
       }
@@ -8198,6 +10170,12 @@
             "state": "translated",
             "value": "Chats suchen…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etsi chat-keskusteluista…"
+          }
         }
       }
     },
@@ -8207,6 +10185,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gespräche suchen…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etsi keskusteluista..."
           }
         }
       }
@@ -8238,6 +10222,12 @@
             "state": "translated",
             "value": "Modelle suchen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etsi tekoälymalleja"
+          }
         }
       }
     },
@@ -8247,6 +10237,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modelle suchen…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etsi tekoälymalleista..."
           }
         }
       }
@@ -8267,6 +10263,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Plugins suchen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etsi lisäosia"
           }
         }
       }
@@ -8298,6 +10300,12 @@
             "state": "translated",
             "value": "Suchen…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hae..."
+          }
         }
       }
     },
@@ -8328,6 +10336,12 @@
             "state": "translated",
             "value": "Entdecke was Osaurus kann"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Katso mitä Osauruksen avulla voi saada aikaan"
+          }
         }
       }
     },
@@ -8337,6 +10351,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alles auswählen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse kaikki"
           }
         }
       }
@@ -8348,6 +10368,12 @@
             "state": "translated",
             "value": "Eingabegerät auswählen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse syötelaite"
+          }
         }
       }
     },
@@ -8357,6 +10383,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modell auswählen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse tekoälymalli"
           }
         }
       }
@@ -8378,6 +10410,12 @@
             "state": "translated",
             "value": "Option auswählen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse vaihtoehdoista"
+          }
         }
       }
     },
@@ -8387,6 +10425,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Wähle mindestens einen Agenten, um VAD zu aktivieren"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ota jatkuva puheen havainnointi käyttöön valitsemalla ainakin yksi agentti."
           }
         }
       }
@@ -8418,6 +10462,12 @@
             "state": "translated",
             "value": "Ausgewähltes Modell ist veraltet."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valittu tekoälymalli on vanhentunut."
+          }
         }
       }
     },
@@ -8427,6 +10477,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Jetzt senden"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lähetä nyt"
           }
         }
       }
@@ -8438,6 +10494,12 @@
             "state": "translated",
             "value": "Wird gesendet…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lähettää…"
+          }
         }
       }
     },
@@ -8447,6 +10509,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Empfindlichkeitsstufe"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herkkyystaso"
           }
         }
       }
@@ -8458,6 +10526,12 @@
             "state": "translated",
             "value": "Separates Dateisystem pro Agent"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erillinen tiedostojärjestelmä kullakin agentilla"
+          }
         }
       }
     },
@@ -8467,6 +10541,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Server"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Osaurus-palvelin"
           }
         }
       }
@@ -8478,6 +10558,12 @@
             "state": "translated",
             "value": "Serverfehler"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palvelinvirhe"
+          }
         }
       }
     },
@@ -8487,6 +10573,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Server läuft"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palvelin toiminnassa"
           }
         }
       }
@@ -8498,6 +10590,12 @@
             "state": "translated",
             "value": "Server gestoppt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palvelin pysäytetty"
+          }
         }
       }
     },
@@ -8507,6 +10605,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Server-URL"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palvelimen URL"
           }
         }
       }
@@ -8518,6 +10622,12 @@
             "state": "translated",
             "value": "Server ist gesperrt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palvelin on lukittu"
+          }
         }
       }
     },
@@ -8528,6 +10638,12 @@
             "state": "translated",
             "value": "Server läuft nicht"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palvelin ei ole toiminnassa"
+          }
         }
       }
     },
@@ -8537,6 +10653,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Server läuft"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palvelin on toiminnassa"
           }
         }
       }
@@ -8558,6 +10680,12 @@
             "state": "translated",
             "value": "Als Standard setzen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aseta oletusvalinta"
+          }
         }
       }
     },
@@ -8567,6 +10695,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sandbox einrichten"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Määrittele suoritusympäristö"
           }
         }
       }
@@ -8648,6 +10782,12 @@
             "state": "translated",
             "value": "Einstellungen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asetukset"
+          }
         }
       }
     },
@@ -8658,6 +10798,12 @@
             "state": "translated",
             "value": "Einstellungen…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asetukset…"
+          }
         }
       }
     },
@@ -8667,6 +10813,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Einrichtung"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asetukset"
           }
         }
       }
@@ -8697,6 +10849,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Schatten"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varjot"
           }
         }
       }
@@ -8738,6 +10896,12 @@
             "state": "translated",
             "value": "Kurzbeschreibung"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lyhyt kuvaus"
+          }
         }
       }
     },
@@ -8748,6 +10912,12 @@
             "state": "translated",
             "value": "Alle anzeigen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä kaikki"
+          }
         }
       }
     },
@@ -8757,6 +10927,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Weniger anzeigen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä vähemmän"
           }
         }
       }
@@ -8777,6 +10953,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Seitenleiste"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sivupalkki"
           }
         }
       }
@@ -8808,6 +10990,12 @@
             "state": "translated",
             "value": "Fähigkeit"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taito"
+          }
         }
       }
     },
@@ -8838,6 +11026,12 @@
             "state": "translated",
             "value": "Skills"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ohjeistukset"
+          }
         }
       }
     },
@@ -8858,6 +11052,12 @@
             "state": "translated",
             "value": "Überspringen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ohita"
+          }
         }
       }
     },
@@ -8867,6 +11067,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Erstmal überspringen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ohita toistaiseksi"
           }
         }
       }
@@ -8878,6 +11084,12 @@
             "state": "translated",
             "value": "Klein"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pieni"
+          }
         }
       }
     },
@@ -8887,6 +11099,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Klein (<2 GB)"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pieni (<2 GB)"
           }
         }
       }
@@ -8938,6 +11156,12 @@
             "state": "translated",
             "value": "Etwas ist schiefgelaufen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jotain meni pieleen"
+          }
         }
       }
     },
@@ -8961,6 +11185,16 @@
         }
       }
     },
+    "Speak and see your words here...": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprich und sieh deine Worte hier…"
+          }
+        }
+      }
+    },
     "Specialized knowledge and guidance for the AI": {
       "localizations": {
         "de": {
@@ -8978,6 +11212,12 @@
             "state": "translated",
             "value": "Sprachmodell"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tunnistusmalli"
+          }
         }
       }
     },
@@ -8988,6 +11228,12 @@
             "state": "translated",
             "value": "Download starten"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aloita lataus"
+          }
         }
       }
     },
@@ -8997,6 +11243,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Server starten"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käynnistä palvelin"
           }
         }
       }
@@ -9017,6 +11269,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bei Anmeldung starten"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käynnistä automaattisesti"
           }
         }
       }
@@ -9048,6 +11306,12 @@
             "state": "translated",
             "value": "Osaurus verwenden"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aloita Osauruksen käyttö"
+          }
         }
       }
     },
@@ -9057,6 +11321,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Startet"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käynnistetään"
           }
         }
       }
@@ -9068,6 +11338,12 @@
             "state": "translated",
             "value": "Server wird gestartet…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käynnistetään palvelinta..."
+          }
         }
       }
     },
@@ -9077,6 +11353,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Startet…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käynnistetään…"
           }
         }
       }
@@ -9088,6 +11370,12 @@
             "state": "translated",
             "value": "Starte…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käynnistetään…"
+          }
         }
       }
     },
@@ -9097,6 +11385,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Statistiken"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilastot"
           }
         }
       }
@@ -9108,6 +11402,12 @@
             "state": "translated",
             "value": "Status"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TIla"
+          }
         }
       }
     },
@@ -9117,6 +11417,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Stopp"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pysäytä"
           }
         }
       }
@@ -9138,6 +11444,12 @@
             "state": "translated",
             "value": "Gestoppt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pysäytetty"
+          }
         }
       }
     },
@@ -9148,6 +11460,12 @@
             "state": "translated",
             "value": "Stoppt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pysäytetään"
+          }
         }
       }
     },
@@ -9157,6 +11475,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Server wird gestoppt…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pysäytetään palvelinta…"
           }
         }
       }
@@ -9178,6 +11502,12 @@
             "state": "translated",
             "value": "Speicher"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekoälymallien tallennus"
+          }
         }
       }
     },
@@ -9188,6 +11518,12 @@
             "state": "translated",
             "value": "An einem sicheren Ort aufbewahren"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tallenna turvalliseen paikkaan"
+          }
         }
       }
     },
@@ -9197,6 +11533,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Im Schlüsselbund gespeichert"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tallennettu Apple-avainnippuun"
           }
         }
       }
@@ -9228,6 +11570,12 @@
             "state": "translated",
             "value": "Erfolg"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Onnistui"
+          }
         }
       }
     },
@@ -9237,6 +11585,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Empfohlene Modelle werden hier angezeigt"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suositellut tekoälymallit näkyvät tässä"
           }
         }
       }
@@ -9248,6 +11602,12 @@
             "state": "translated",
             "value": "Zusammenfassungen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yhteenvedot"
+          }
         }
       }
     },
@@ -9257,6 +11617,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Text zusammenfassen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tee yhteenveto tekstistä"
           }
         }
       }
@@ -9268,6 +11634,12 @@
             "state": "translated",
             "value": "Fasse Folgendes zusammen: "
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tee yhteenveto seuraavasta:"
+          }
         }
       }
     },
@@ -9277,6 +11649,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zusammenfassungs-Aufbewahrung"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yhteenvedon säilytys"
           }
         }
       }
@@ -9297,6 +11675,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Klar! Hier ein Beispiel:"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ilman muuta! Tässä on esimerkki:"
           }
         }
       }
@@ -9338,6 +11722,12 @@
             "state": "translated",
             "value": "System"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Järjestelmä"
+          }
         }
       }
     },
@@ -9378,6 +11768,12 @@
             "state": "translated",
             "value": "System-Prompt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekoälyn järjestelmäsyöte"
+          }
         }
       }
     },
@@ -9387,6 +11783,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Systemeinstellungen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Järjestelmäasetukset"
           }
         }
       }
@@ -9407,6 +11809,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ZEIT"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AIKA"
           }
         }
       }
@@ -9438,6 +11846,12 @@
             "state": "translated",
             "value": "Aufgabe"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tehtävä"
+          }
         }
       }
     },
@@ -9447,6 +11861,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aufgabe abgebrochen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tehtävä peruttu"
           }
         }
       }
@@ -9468,6 +11888,12 @@
             "state": "translated",
             "value": "Aufgabe wurde abgebrochen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tehtävä peruttiin"
+          }
         }
       }
     },
@@ -9477,6 +11903,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aufgaben"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tehtävät"
           }
         }
       }
@@ -9497,6 +11929,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Testen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testi"
           }
         }
       }
@@ -9598,6 +12036,12 @@
             "state": "translated",
             "value": "Die KI wird ausgelöst, wenn sich Dateien in diesem Ordner ändern."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agentti suorittaa halutun tehtävän kun kansion sisällössä havaitaan muutoksia."
+          }
         }
       }
     },
@@ -9607,6 +12051,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Die KI wird diesen Ordner als Arbeitsverzeichnis verwenden."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekoäly käyttää tämän kansion sisältöä"
           }
         }
       }
@@ -9628,6 +12078,12 @@
             "state": "translated",
             "value": "Der Agent bestimmt das Verhalten der KI und die verfügbaren Tools."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agenteilla asetetaan tekoälyn käyttäytyminen ja kyvykkyydet eri käyttötarpeita varten."
+          }
         }
       }
     },
@@ -9638,6 +12094,12 @@
             "state": "translated",
             "value": "Das Modell hat sein Kontextfenster überschritten. Versuche eine kürzere Nachricht oder starte einen neuen Chat."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekoälyn lyhytkestomuisti täyttyi. Koeta antaa sille vähemmän sisältöä tai aloita kokonaan uusi keskustelu."
+          }
         }
       }
     },
@@ -9647,6 +12109,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Der Vorgang hat zu lange gedauert. Bitte erneut versuchen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toiminnon suoritus kesti liian kauan. Ole hyvä ja yritä uudestaan."
           }
         }
       }
@@ -9678,6 +12146,12 @@
             "state": "translated",
             "value": "Der Dienst ist vorübergehend nicht erreichbar. Bitte später erneut versuchen."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palvelu ei ole nyt juuri käytettävissä. Yritä myöhemmin uudelleen."
+          }
         }
       }
     },
@@ -9687,6 +12161,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Theme"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teema"
           }
         }
       }
@@ -9698,6 +12178,12 @@
             "state": "translated",
             "value": "Theme-Editor"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teemaeditori"
+          }
         }
       }
     },
@@ -9707,6 +12193,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Themes"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visuaalinen ulkoasu"
           }
         }
       }
@@ -9738,6 +12230,12 @@
             "state": "translated",
             "value": "Diese Anweisungen werden an die KI gesendet, wenn der Zeitplan ausgeführt wird."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekoäly suorittaa aikataulutetun tehtävän näiden ohjeiden mukaan."
+          }
         }
       }
     },
@@ -9758,6 +12256,12 @@
             "state": "translated",
             "value": "Denkt nach"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pohdinta"
+          }
         }
       }
     },
@@ -9768,6 +12272,12 @@
             "state": "translated",
             "value": "Denkt nach…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pohditaan..."
+          }
         }
       }
     },
@@ -9777,6 +12287,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dieses Feld ist erforderlich"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tämä tieto on pakollinen"
           }
         }
       }
@@ -9807,6 +12323,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dieses Plugin benötigt deine Genehmigung, bevor es geladen werden kann."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisäosalle pitää antaa hyväksyntä ennen sen käyttöä."
           }
         }
       }
@@ -9868,6 +12390,12 @@
             "state": "translated",
             "value": "Zeit"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aika"
+          }
         }
       }
     },
@@ -9877,6 +12405,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zeit zum Abbrechen, bevor die Nachricht automatisch gesendet wird"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viive jonka jälkeen viesti lähetetään jos sitä ei peruta"
           }
         }
       }
@@ -9907,6 +12441,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zu groß"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liian suuri"
           }
         }
       }
@@ -9968,6 +12508,12 @@
             "state": "translated",
             "value": "Tools"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Työkalut"
+          }
         }
       }
     },
@@ -9998,6 +12544,12 @@
             "state": "translated",
             "value": "Gesamt"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yhteensä"
+          }
         }
       }
     },
@@ -10018,6 +12570,12 @@
             "state": "translated",
             "value": "Transkription"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekstimuunnos"
+          }
         }
       }
     },
@@ -10037,6 +12595,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Transkriptionsmodus"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puheen syöttö tekstinä"
           }
         }
       }
@@ -10088,6 +12652,12 @@
             "state": "translated",
             "value": "Nochmal versuchen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yritä uudestaan"
+          }
         }
       }
     },
@@ -10098,6 +12668,12 @@
             "state": "translated",
             "value": "Versuche einen anderen Suchbegriff"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kokeile toista hakutermiä"
+          }
         }
       }
     },
@@ -10107,6 +12683,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Versuche andere Suchbegriffe"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kokeile muuttaa hakuehtoja"
           }
         }
       }
@@ -10158,6 +12740,12 @@
             "state": "translated",
             "value": "Alles rückgängig"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peru kaikki"
+          }
         }
       }
     },
@@ -10167,6 +12755,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Änderung rückgängig"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peru muutos"
           }
         }
       }
@@ -10178,6 +12772,12 @@
             "state": "translated",
             "value": "Alle Dateiänderungen rückgängig machen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peru kaikki tiedostomuokkaukset"
+          }
         }
       }
     },
@@ -10188,6 +12788,12 @@
             "state": "translated",
             "value": "Diese Änderung rückgängig machen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peru tämä muutos"
+          }
         }
       }
     },
@@ -10197,6 +12803,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deinstallieren"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poista asennus"
           }
         }
       }
@@ -10238,6 +12850,12 @@
             "state": "translated",
             "value": "Aktualisieren"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päivitä"
+          }
         }
       }
     },
@@ -10248,6 +12866,12 @@
             "state": "translated",
             "value": "Update verfügbar"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päivitys saatavilla"
+          }
         }
       }
     },
@@ -10257,6 +12881,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aktualisiert"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päivitetty"
           }
         }
       }
@@ -10308,6 +12938,12 @@
             "state": "translated",
             "value": "Benutzerprofil"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käyttäjäprofiili"
+          }
         }
       }
     },
@@ -10348,6 +12984,12 @@
             "state": "translated",
             "value": "VAD"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jatkuva puheen havainnointi"
+          }
         }
       }
     },
@@ -10358,6 +13000,12 @@
             "state": "translated",
             "value": "VAD-Modus"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puheen automaattinen havainnointi"
+          }
         }
       }
     },
@@ -10367,6 +13015,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Version"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versio"
           }
         }
       }
@@ -10458,6 +13112,12 @@
             "state": "translated",
             "value": "Stimme"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puheasetukset"
+          }
         }
       }
     },
@@ -10467,6 +13127,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sprachaktivitätserkennung"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jatkuva puheen havaitseminen"
           }
         }
       }
@@ -10478,6 +13144,12 @@
             "state": "translated",
             "value": "Spracherkennung-Fehler: %@"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puheen havaitsemisvirhe: %@"
+          }
         }
       }
     },
@@ -10487,6 +13159,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Spracherkennung: Deaktiviert – Zum Aktivieren klicken"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jatkuva puheen havaitseminen ei käytössä — klikkaa käyttääksesi"
           }
         }
       }
@@ -10498,6 +13176,12 @@
             "state": "translated",
             "value": "Spracherkennung: Hört zu – Zum Deaktivieren klicken"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jatkuva puheen havaitseminen käytössä — klikkaa lopettaaksesi"
+          }
         }
       }
     },
@@ -10507,6 +13191,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Spracherkennung: Kein Modell ausgewählt"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puheen havaitseminen: havaitsemismallia ei valittuna"
           }
         }
       }
@@ -10518,6 +13208,12 @@
             "state": "translated",
             "value": "Spracherkennung: Nicht konfiguriert (Agenten in den Einstellungen auswählen)"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puheen havaitseminen: ei määritetty (valitse agentit asetuksissa)"
+          }
         }
       }
     },
@@ -10527,6 +13223,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Spracherkennung: Bereit – Zum Deaktivieren klicken"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puheen havaitseminen: Valmiina — klikkaa poistaaksesi käytöstä"
           }
         }
       }
@@ -10538,6 +13240,12 @@
             "state": "translated",
             "value": "Spracherkennung: Startet…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puheen havaitseminen: Aloitetaan…"
+          }
         }
       }
     },
@@ -10547,6 +13255,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Spracheingabe"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puhesyöte"
           }
         }
       }
@@ -10558,6 +13272,12 @@
             "state": "translated",
             "value": "Spracheingabe im Chat"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puhesyöte Chat-keskustelussa"
+          }
         }
       }
     },
@@ -10567,6 +13287,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sprachempfindlichkeit"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puheen havaitsemisen herkkyys"
           }
         }
       }
@@ -10578,6 +13304,12 @@
             "state": "translated",
             "value": "Sprachtranskription"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puheesta tekstiksi"
+          }
         }
       }
     },
@@ -10587,6 +13319,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sprachtranskription bereit"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puhe muunnettu tekstiksi"
           }
         }
       }
@@ -10608,6 +13346,12 @@
             "state": "translated",
             "value": "ARBEITSGEDÄCHTNIS"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TYÖMUISTI"
+          }
         }
       }
     },
@@ -10618,6 +13362,12 @@
             "state": "translated",
             "value": "Wartet"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odottaa"
+          }
         }
       }
     },
@@ -10627,6 +13377,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Warte auf Antwort..."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odotetaan vastausta..."
           }
         }
       }
@@ -10668,6 +13424,12 @@
             "state": "translated",
             "value": "Aktivierungswort-Einstellungen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herätesana-asetukset"
+          }
         }
       }
     },
@@ -10677,6 +13439,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Watcher"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiedostovahdit"
           }
         }
       }
@@ -10688,6 +13456,12 @@
             "state": "translated",
             "value": "Wöchentlich"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viikottain"
+          }
         }
       }
     },
@@ -10697,6 +13471,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Wochenbericht"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viikkoraportti"
           }
         }
       }
@@ -10708,6 +13488,12 @@
             "state": "translated",
             "value": "Was soll erledigt werden?"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mitä haluat tehtävän?"
+          }
         }
       }
     },
@@ -10717,6 +13503,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Was soll die KI tun, wenn dies ausgeführt wird?"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mikä on tekoälylle suoritettavaksi annettava tehtävä?"
           }
         }
       }
@@ -10738,6 +13530,12 @@
             "state": "translated",
             "value": "Was kommt als Nächstes?"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mitä seuraavaksi?"
+          }
         }
       }
     },
@@ -10758,6 +13556,12 @@
             "state": "translated",
             "value": "Breit"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leveä"
+          }
         }
       }
     },
@@ -10767,6 +13571,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Arbeit"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Työ"
           }
         }
       }
@@ -10778,6 +13588,12 @@
             "state": "translated",
             "value": "Arbeitsgedächtnis"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Työmuisti"
+          }
         }
       }
     },
@@ -10787,6 +13603,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Blogbeitrag schreiben"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kirjoita blogi-artikkeli"
           }
         }
       }
@@ -10798,6 +13620,12 @@
             "state": "translated",
             "value": "Schreibe einen Blogbeitrag über "
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kirjoita blogi-artikkeli aiheesta"
+          }
         }
       }
     },
@@ -10808,6 +13636,12 @@
             "state": "translated",
             "value": "Code schreiben"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuota ohjelmakoodia"
+          }
         }
       }
     },
@@ -10817,6 +13651,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Schreibe Code, der "
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tee ohjelmakoodia joka"
           }
         }
       }
@@ -10838,6 +13678,12 @@
             "state": "translated",
             "value": "Jährlich"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vuosittain"
+          }
         }
       }
     },
@@ -10847,6 +13693,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Du"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinä"
           }
         }
       }
@@ -10858,6 +13710,12 @@
             "state": "translated",
             "value": "Dein API Key verlässt nie dein Gerät."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API-avain säilytetään vain omalla tietokoneellasi."
+          }
         }
       }
     },
@@ -10867,6 +13725,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deine API Keys sind sicher im Schlüsselbund gespeichert."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API-avaimesi tallennetaan turvallisesti Apple-avainnippuun"
           }
         }
       }
@@ -10878,6 +13742,12 @@
             "state": "translated",
             "value": "Deine Überschreibungen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poikkeutuksesi"
+          }
         }
       }
     },
@@ -10887,6 +13757,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deine Identität ist aktiv"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tunniste"
           }
         }
       }
@@ -10898,6 +13774,12 @@
             "state": "translated",
             "value": "Dein Schlüssel verlässt nie dein Gerät."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avain säilytetään vain omalla tietokoneellasi."
+          }
         }
       }
     },
@@ -10907,6 +13789,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dein Name (optional)"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nimesi (valinnainen)"
           }
         }
       }
@@ -10918,6 +13806,12 @@
             "state": "translated",
             "value": "Dein Server ist im lokalen Netzwerk sichtbar, solange Bonjour aktiviert ist."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palvelimesi näkyy lähiverkossa Bonjour-palvelun ollessa päällä."
+          }
         }
       }
     },
@@ -10927,6 +13821,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Code"
+          }
+        }
+      }
+    },
+    "downloaded": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "heruntergeladen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ladattu"
           }
         }
       }
@@ -10961,42 +13871,18 @@
         }
       }
     },
-    "to send": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "zum Senden"
-          }
-        }
-      }
-    },
-    "tokens": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Token"
-          }
-        }
-      }
-    },
-    "used": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "verbraucht"
-          }
-        }
-      }
-    },
     "model": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Modell"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "malli"
           }
         }
       }
@@ -11008,95 +13894,53 @@
             "state": "translated",
             "value": "Modelle"
           }
-        }
-      }
-    },
-    "downloaded": {
-      "localizations": {
-        "de": {
+        },
+        "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "heruntergeladen"
+            "value": "mallit"
           }
         }
       }
     },
-    "Installed": {
+    "to send": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Installiert"
+            "value": "zum Senden"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "lähettää"
           }
         }
       }
     },
-    "Recovery": {
+    "tokens": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wiederherstellung"
+            "value": "Token"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tokenia käytetty"
           }
         }
       }
     },
-    "Recovery code saved": {
+    "used": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wiederherstellungscode gespeichert"
-          }
-        }
-      }
-    },
-    "From MLX registry": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aus MLX-Registry"
-          }
-        }
-      }
-    },
-    "Speak and see your words here...": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sprich und sieh deine Worte hier…"
-          }
-        }
-      }
-    },
-    "RAM": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Arbeitsspeicher"
-          }
-        }
-      }
-    },
-    "Disk": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Festplatte"
-          }
-        }
-      }
-    },
-    "%.0f GB free / %.0f GB": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%.0f GB frei / %.0f GB"
+            "value": "verbraucht"
           }
         }
       }

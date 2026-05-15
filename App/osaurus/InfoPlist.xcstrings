@@ -11,6 +11,12 @@
             "value" : "Osaurus"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Osaurus"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26,6 +32,12 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "osaurus"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
             "value" : "osaurus"
           }
         },
@@ -47,6 +59,12 @@
             "value" : "Osaurus plugins may use automation to control other applications on your behalf."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Osaurus plugins may use automation to control other applications on your behalf."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -62,6 +80,12 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "Osaurus plugins may access your calendar to read and create events."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
             "value" : "Osaurus plugins may access your calendar to read and create events."
           }
         },
@@ -83,6 +107,12 @@
             "value" : "Osaurus plugins may access your calendar to read and create events."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Osaurus plugins may access your calendar to read and create events."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -98,6 +128,12 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "Osaurus plugins may access your contacts to search and read contact information."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
             "value" : "Osaurus plugins may access your contacts to search and read contact information."
           }
         },
@@ -119,6 +155,12 @@
             "value" : ""
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : ""
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -134,6 +176,12 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "Osaurus uses the local network to discover and connect to agents running on other devices."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
             "value" : "Osaurus uses the local network to discover and connect to agents running on other devices."
           }
         },
@@ -155,6 +203,12 @@
             "value" : "Osaurus plugins may access your location to provide location-based services."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Osaurus plugins may access your location to provide location-based services."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -170,6 +224,12 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "Osaurus plugins may access your location to provide location-based services."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
             "value" : "Osaurus plugins may access your location to provide location-based services."
           }
         },
@@ -191,6 +251,12 @@
             "value" : "Osaurus uses the microphone for on-device voice transcription with FluidAudio."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Osaurus uses the microphone for on-device voice transcription with FluidAudio."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -209,6 +275,12 @@
             "value" : "Osaurus plugins may access your reminders to read and create tasks."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Osaurus plugins may access your reminders to read and create tasks."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -224,6 +296,12 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "Osaurus can capture system audio for transcription. Screen content is not recorded."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
             "value" : "Osaurus can capture system audio for transcription. Screen content is not recorded."
           }
         },
